@@ -1,0 +1,70 @@
+.estilistas-table {
+  width: 100%;
+  max-width: 1100px;
+  margin: 40px auto 0 auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  color: #fff;
+  font-size: 1.18rem;
+}
+
+.estilistas-page-container {
+  max-width: 1100px;
+  margin: 40px auto 0 auto;
+  padding: 32px 24px;
+  font-family: 'Roboto', 'Segoe UI', Arial, sans-serif;
+  background: #222;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+}
+
+.estilistas-page-container h1, .estilistas-page-container h2, .estilistas-page-container h3 {
+  text-align: center;
+  font-family: inherit;
+}
+
+.estilistas-table {
+  margin: 0 auto;
+  font-family: inherit;
+}
+.estilistas-table th, .estilistas-table td {
+  padding: 22px 18px;
+  text-align: left;
+  font-size: 1.18rem;
+  color: #fff;
+}
+.estilistas-table th {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.22rem;
+  letter-spacing: 0.5px;
+}
+.estilistas-table tr:not(:last-child) {
+  border-bottom: 1.5px solid #e3e6f0;
+}
+.estilistas-table button {
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  margin: 0 10px;
+  font-weight: 600;
+  font-size: 1.12rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+  transition: background 0.2s, transform 0.15s, box-shadow 0.15s;
+  letter-spacing: 0.5px;
+  outline: none;
+  border-bottom: 2px solid rgba(0,0,0,0.08);
+}
+.estilistas-table button:hover {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 6px 16px rgba(57,73,171,0.18);
+}
+/* Centrar títulos principales */
+h1, h2, h3, .titulo-principal {
+  text-align: center;
+}

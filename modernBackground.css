@@ -1,0 +1,14 @@
+body {
+  background: linear-gradient(120deg, #232526 0%, #414345 40%, #1a237e 100%);
+  min-height: 100vh;
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+/* Puedes cambiar '/fondo-barberia.jpg' por el nombre de cualquier imagen que tengas en la carpeta public */
+
+/* Puedes ajustar la opacidad de los paneles para que se vea el fondo */
+.app-panel, .modal {
+  background: rgba(255,255,255,0.92);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+}

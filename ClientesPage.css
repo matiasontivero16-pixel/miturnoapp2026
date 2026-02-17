@@ -1,0 +1,190 @@
+/* Estilos para el formulario de agregar cliente */
+
+.form-agregar-cliente input[type="text"],
+.form-agregar-cliente input[type="email"],
+.form-agregar-cliente input[type="tel"] {
+  font-size: 1.15rem;
+  padding: 10px 14px;
+  margin-right: 8px;
+  border-radius: 5px;
+  border: 1px solid #bbb;
+  min-width: 180px;
+  box-sizing: border-box;
+}
+
+.form-agregar-cliente button[type="submit"] {
+  font-size: 1.15rem;
+  padding: 10px 24px;
+  border-radius: 5px;
+
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.form-agregar-cliente button[type="submit"]:hover {
+
+}
+
+
+.clientes-page-container {
+  max-width: 1100px;
+  margin: 40px auto 0 auto;
+  padding: 32px 24px;
+  font-family: 'Roboto', 'Segoe UI', Arial, sans-serif;
+  background: #222;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+}
+
+.clientes-page-container h1, .clientes-page-container h2, .clientes-page-container h3 {
+  text-align: center;
+  font-family: inherit;
+}
+
+.clientes-table {
+  margin: 0 auto;
+  font-family: inherit;
+}
+
+.clientes-table {
+  width: 100%;
+  max-width: 1100px;
+  margin: 40px auto 0 auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  color: #fff;
+  font-size: 1.18rem;
+}
+.clientes-table th, .clientes-table td {
+  padding: 22px 18px;
+  text-align: left;
+  font-size: 1.18rem;
+  color: #fff;
+}
+.clientes-table th {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.22rem;
+  letter-spacing: 0.5px;
+}
+.clientes-table tr:not(:last-child) {
+  border-bottom: 1.5px solid #e3e6f0;
+}
+.clientes-table button {
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  margin: 0 10px;
+  font-weight: 600;
+  font-size: 1.12rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+  transition: background 0.2s, transform 0.15s, box-shadow 0.15s;
+  letter-spacing: 0.5px;
+  outline: none;
+  border-bottom: 2px solid rgba(0,0,0,0.08);
+}
+.clientes-table button:hover {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 6px 16px rgba(57,73,171,0.18);
+}
+/* Centrar títulos principales */
+h1, h2, h3, .titulo-principal {
+  text-align: center;
+}
+
+.form-agregar-cliente input[type="text"],
+.form-agregar-cliente input[type="email"],
+.form-agregar-cliente input[type="tel"] {
+  font-size: 1.25rem;
+  padding: 14px 18px;
+  margin: 0 10px 18px 0;
+  border-radius: 10px;
+  border: 1.5px solid #b0bec5;
+  min-width: 220px;
+  box-sizing: border-box;
+
+  transition: border 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.form-agregar-cliente input[type="text"]:focus,
+.form-agregar-cliente input[type="email"]:focus,
+.form-agregar-cliente input[type="tel"]:focus {
+  border: 1.5px solid #3949ab;
+  outline: none;
+  box-shadow: 0 4px 16px rgba(57,73,171,0.10);
+}
+  border: none;
+
+.form-agregar-cliente button[type="submit"] {
+  font-size: 1.25rem;
+  padding: 14px 32px;
+  border-radius: 10px;
+  background: #3949ab;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s, box-shadow 0.15s;
+  box-shadow: 0 2px 8px rgba(57,73,171,0.10);
+  margin-top: 10px;
+}
+.form-agregar-cliente button[type="submit"]:hover {
+
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 6px 16px rgba(57,73,171,0.18);
+}
+  border-bottom: 2px solid #0d47a1;
+
+.clientes-table {
+  width: 100%;
+  max-width: 1100px;
+  margin: 40px auto 0 auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  color: #222;
+  font-size: 1.18rem;
+
+}
+.clientes-table th, .clientes-table td {
+  padding: 22px 18px;
+  text-align: left;
+  font-size: 1.18rem;
+  color: #fff;
+}
+.clientes-table th {
+
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.22rem;
+  letter-spacing: 0.5px;
+}
+.clientes-table tr:not(:last-child) {
+  border-bottom: 1.5px solid #e3e6f0;
+}
+
+/* Botones de la tabla */
+.clientes-table button {
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  margin: 0 10px;
+  font-weight: 600;
+  font-size: 1.12rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+  transition: background 0.2s, transform 0.15s, box-shadow 0.15s;
+  letter-spacing: 0.5px;
+  outline: none;
+  border-bottom: 2px solid rgba(0,0,0,0.08);
+}
